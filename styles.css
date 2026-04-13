@@ -1,0 +1,70 @@
+/* Basic page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header styling */
+header {
+  background-color: #1f3c88;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation bar */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content */
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+.hero,
+.content-box {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.hero img,
+.page-image {
+  width: 100%;
+  max-width: 800px;
+  display: block;
+  margin: 15px auto 0 auto;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: #1f3c88;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
